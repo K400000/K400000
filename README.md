@@ -6,7 +6,7 @@
 
 ---
 
-### 🚀 What I'm up to
+## What I'm up to
 
 * 🌱 **Software Engineer Training:** Actively sharpening my skills with the **[Compax Tech Solutions](https://www.instagram.com/compax_tech.sol/)** software house group.
 * 👨‍💻 **Leadership:** Serving as the **President of Computer Science (CS28)**.
@@ -15,6 +15,8 @@
     * Role: **Club Lead** for the **[Cyber Geek Club](https://www.instagram.com/cybergeekclub.src/)** (2026).
 
 ---
+
+## Tech Stack
 
 **Languages**
 <br>
